@@ -18,6 +18,8 @@ htmls: chapters/chapter_11/section11_4b.html chapters/chapter_11/section11_5a.ht
 htmls: chapters/chapter_11/section11_6a.html chapters/chapter_11/section11_6b.html chapters/chapter_11/section11_7.html
 htmls: chapters/chapter_11/section11_8.html chapters/chapter_11/section11_9a.html chapters/chapter_11/section11_9b.html
 htmls: chapters/chapter_11/section11_10a.html chapters/chapter_11/section11_10b.html chapters/chapter_11/section11_11a.html
+htmls: chapters/chapter_10/section10_1.html chapters/chapter_10/section10_2.html chapters/chapter_10/section10_3a.html
+htmls: chapters/chapter_10/section10_3b.html
 
 %.html: %.typ
 	typst compile $*.typ --format html --features html --root ../.. --input root=../../ --input html-frames=true --input individualchs=true
@@ -36,6 +38,8 @@ pdfs: chapters/chapter_11/section11_4b.pdf chapters/chapter_11/section11_5a.pdf 
 pdfs: chapters/chapter_11/section11_6a.pdf  chapters/chapter_11/section11_6b.pdf chapters/chapter_11/section11_7.pdf
 pdfs: chapters/chapter_11/section11_8.pdf chapters/chapter_11/section11_9a.pdf chapters/chapter_11/section11_9b.pdf
 pdfs: chapters/chapter_11/section11_10a.pdf chapters/chapter_11/section11_10b.pdf chapters/chapter_11/section11_11a.pdf
+pdfs: chapters/chapter_10/section10_1.pdf chapters/chapter_10/section10_2.pdf chapters/chapter_10/section10_3a.pdf
+pdfs: chapters/chapter_10/section10_3b.pdf
 
 %.pdf: %.typ
 	typst compile $*.typ --pdf-standard ua-1 --root ../.. --input individualchs=true

@@ -71,6 +71,10 @@
 #include "chapters/chapter_11/section11_10a.typ"
 #include "chapters/chapter_11/section11_10b.typ"
 #include "chapters/chapter_11/section11_11a.typ"
-
-
 #include "chapters/chapter_11/section11_11b.typ"
+
+// post test 3
+#include "chapters/chapter_10/section10_1.typ"
+#include "chapters/chapter_10/section10_2.typ"
+#include "chapters/chapter_10/section10_3a.typ"
+#include "chapters/chapter_10/section10_3b.typ"
