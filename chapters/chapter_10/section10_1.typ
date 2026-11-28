@@ -49,7 +49,10 @@ What does this path look like? To start figuring this out, we can plug in values
 
 Then we can plot the points and "watch" where the robot goes.
 
-todo picture
+#figure(image(
+  "figures/10_1ex0.svg",
+  alt: "sketch of parametric curve, a parabola facing right with arrows starting at the bottom right, heading towards the vertex, and up and to the right on the upper branch",
+))
 
 We can see the robot starts at #auto-alt($(8,-5)$) at #auto-alt($t=-3$) and travels around in a parabolic shape until it stops at #auto-alt($t=3$) when it is at the point #auto-alt($(8,1)$).
 

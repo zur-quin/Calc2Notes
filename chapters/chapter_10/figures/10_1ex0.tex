@@ -1,0 +1,30 @@
+\documentclass[convert={svg,command=\unexpanded{{inkscape\space --pdf-poppler\space --export-type="svg"\space --pages=1\space -o\space \outfile\space \infile}}}]{standalone}% 'crop' is the default for v1.0, before it was 'preview'
+
+\include{../../plot_settings.tex}
+
+\usetikzlibrary{decorations.text, decorations.pathmorphing, topaths, decorations.markings, arrows.meta} 
+
+
+\begin{document}
+\begin{tikzpicture}
+	\begin{axis}[
+			twoDaxis,
+			xmin = -2, xmax = 9,
+			ymin = -6, ymax = 2,
+			grid = both,
+			% xtick = {1,2.6},
+			% xticklabels = {1,$t$},
+			% ytick=\empty,
+			% xmin = 0,
+		]
+		\addplot[black, thick, samples = 50, domain=-3:3,variable=\t,decoration={markings, mark=between positions 0 and 1 step 10mm with {\arrow[line width=2pt]{Straight Barb}}}, postaction={decorate}] ({t*t-1},{t-2}) node[pos=0, below] {$t=-3$} node[pos=1, below] {$t=3$};
+		\node[inner sep = 0, minimum size = 4pt, fill = blue, circle] at (8,-5) {};
+		\node[inner sep = 0, minimum size = 4pt, fill = blue, circle] at (3,-4) {};
+		\node[inner sep = 0, minimum size = 4pt, fill = blue, circle] at (0,-3) {};
+		\node[inner sep = 0, minimum size = 4pt, fill = blue, circle] at (-1,-2) {};
+		\node[inner sep = 0, minimum size = 4pt, fill = blue, circle] at (0,-1) {};
+		\node[inner sep = 0, minimum size = 4pt, fill = blue, circle] at (3,0) {};
+		\node[inner sep = 0, minimum size = 4pt, fill = blue, circle] at (8,1) {};
+	\end{axis}
+\end{tikzpicture}
+\end{document}
