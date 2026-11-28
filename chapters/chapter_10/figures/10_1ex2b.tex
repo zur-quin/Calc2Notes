@@ -1,0 +1,35 @@
+\documentclass[convert={svg,command=\unexpanded{{inkscape\space --pdf-poppler\space --export-type="svg"\space --pages=1\space -o\space \outfile\space \infile}}}]{standalone}% 'crop' is the default for v1.0, before it was 'preview'
+
+\include{../../plot_settings.tex}
+
+\usetikzlibrary{decorations.text, decorations.pathmorphing, topaths, decorations.markings, arrows.meta} 
+
+
+\begin{document}
+\begin{tikzpicture}
+	\begin{axis}[
+			twoDaxis,
+			xmin = -1.5, xmax = 1.8,
+			ymin = -1.5, ymax = 1.5,
+			% grid = both,
+			xtick = \empty,
+			ytick = \empty,
+			xticklabels = {},
+			colorbar,
+			colorbar style={
+					title={$t$},
+					ytick = {0,1.57,3.14,4.71,6.28},
+					yticklabels ={0,$\frac{\pi}{2}$,$\pi$,$\frac{3\pi}{2}$,$2\pi$}
+				},
+			% ytick=\empty,
+			% xmin = 0,
+		]
+		\addplot[thick, samples = 500, domain=0:6.28,variable=\t,point meta = t,mesh] ({(1+t/45)*cos(4*t r)},{(1+t/45)*sin(4*t r)});
+		\addplot[domain=0:6.28,variable=\t, draw = none, decoration={markings, mark=between positions 0 and 1 step 16.75cm with {\arrow[line width=2pt]{Straight Barb}}}, postaction={decorate}] ({(1+t/45)*cos(4*t r)},{(1+t/45)*sin(4*t r)});
+
+		\node[inner sep = 0, minimum size = 4pt, fill = blue, circle, label={above left:$t=0$}] at (1,0) {};
+		\node[inner sep = 0, minimum size = 4pt, fill = red, circle, label={above right:$t=2\pi$}] at (1.14,0) {};
+		% \node[inner sep = 0, minimum size = 4pt, fill = blue, circle] at (0,1) {};
+	\end{axis}
+\end{tikzpicture}
+\end{document}

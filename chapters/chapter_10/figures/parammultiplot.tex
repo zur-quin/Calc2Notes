@@ -1,0 +1,47 @@
+\documentclass[convert={svg,command=\unexpanded{{inkscape\space --pdf-poppler\space --export-type="svg"\space --pages=1\space -o\space \outfile\space \infile}}}]{standalone}% 'crop' is the default for v1.0, before it was 'preview'
+
+\include{../../plot_settings.tex}
+\usepgfplotslibrary{groupplots}
+\usetikzlibrary{decorations.text, decorations.pathmorphing, topaths, decorations.markings} 
+
+
+\begin{document}
+\begin{tikzpicture}
+	\begin{groupplot}[
+			group style={
+					group name=small,
+					group size=2 by 1,
+					horizontal sep=0.7cm,
+					% x labels at=edge bottom,
+				},
+			width=8.5cm,height=7cm,
+		]
+		\nextgroupplot[
+			twoDaxis,
+			xlabel = {$t$},
+			ylabel = {$x=f(t)$},
+			xmin = -2.2, xmax = 2.2,
+			ymin = -2.2, ymax = 2.2,
+			grid = both,
+			grid style={line width=.1pt, draw=gray!10},
+			major grid style={line width=.2pt,draw=gray!50},
+			axis lines=middle,
+			minor tick num=4,
+		]
+		\addplot[black, thick, samples = 100, domain=-2:2] {x^3-3*x};
+		\nextgroupplot[
+			twoDaxis,
+			xlabel = {$t$},
+			ylabel = {$y=g(t)$},
+			xmin = -2.2, xmax = 2.2,
+			ymin = -2.2, ymax = 2.2,
+			grid = both,
+			grid style={line width=.1pt, draw=gray!10},
+			major grid style={line width=.2pt,draw=gray!50},
+			axis lines=middle,
+			minor tick num=4,
+		]
+		\addplot[black, thick, samples = 1000, domain=-2:2] {sqrt(4-x^2)};
+	\end{groupplot}
+\end{tikzpicture}
+\end{document}

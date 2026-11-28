@@ -1,0 +1,24 @@
+\documentclass[convert={svg,command=\unexpanded{{inkscape\space --pdf-poppler\space --export-type="svg"\space --pages=1\space -o\space \outfile\space \infile}}}]{standalone}% 'crop' is the default for v1.0, before it was 'preview'
+
+\include{../../plot_settings.tex}
+
+\usetikzlibrary{decorations.text, decorations.pathmorphing, topaths, decorations.markings} 
+
+
+\begin{document}
+\begin{tikzpicture}
+	\begin{axis}[
+			twoDaxis,
+			xmin = -3.1, xmax = 3.1,
+			ymin = -3.1, ymax = 3,
+			% grid = both,
+			% xtick = {-1,1},
+			% ytick = {-1,1},
+			xticklabels = {},
+			ytick=\empty,
+			% xmin = 0,
+		]
+		\addplot[black, thick, samples = 50, domain=-2:2,variable=\t,decoration={markings, mark=between positions 0 and 1 step 10mm with {\arrow[line width=2pt]{Straight Barb}}}, postaction={decorate}] ({t^3},{t});
+	\end{axis}
+\end{tikzpicture}
+\end{document}
