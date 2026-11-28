@@ -289,3 +289,4 @@
 #let imperialwater = lb-ft3(62.4)
 
 #let mathcalR = inline_eq($cal(R)$, "script R")
+#let mathcalC = inline_eq($cal(C)$, "script C")
