@@ -45,7 +45,11 @@
 
 #emph-block[
   10.3 Learning Objectives
-  - Determine when a series converges or diverges
+  - Understand the connection between polar and Cartesian coordinates
+  - Plot polar coordinates
+  - Convert between polar and Cartesian coordinates
+  - Graph polar equations
+  - Determine tangent lines of polar equations
 ]
 
 

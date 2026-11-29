@@ -290,3 +290,4 @@
 
 #let mathcalR = inline_eq($cal(R)$, "script R")
 #let mathcalC = inline_eq($cal(C)$, "script C")
+#let mathcalO = inline_eq($cal(O)$, "script O")
