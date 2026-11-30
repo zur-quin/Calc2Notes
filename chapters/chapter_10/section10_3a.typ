@@ -78,6 +78,43 @@ To represent a location on a plane we can use the Cartesian coordinate system. T
   #figure(image("figures/10_3polarplotpoints.svg", alt: "a polar axis with 4 points plotted"))
 ]
 
+If we consider the polar axis to line up with the positive $x$ axis in the Cartesian plane, then we can think about how to describe the location of the point with either polar _or_ Cartesian coordinates. We can also use this to translate back and forth between the 2 coordinate systems.
+#figure(image(
+  "figures/10_3polarconvert.svg",
+  alt: "generic polar coordinate drawn on a polar axis with a Cartesian axis on top.",
+))
+
+#theorem[Converting from polar to Cartesian coordinates][
+  Given a point $P$ in polar coordinates $(r, theta)$, we can convert these to Cartesian coordinates by using $ x = r cos(theta), "    " y = r sin(theta) $
+]
+We know this from our usual unit-circle understanding of points, we have a triangle like the one below each time.
+
+#figure(image("figures/triangle.svg", alt: "a right triangle with x,y,theta, and r labeled."))
+
+Recall, $x/r=cos(theta)$ and $y/r=sin(theta)$
+
+#example[
+  Convert the following polar coordinates to Cartesian coordinates.
+  + $(2,(2pi)/3)$
+  + $(2,pi/4)$
+  + $(-1,pi/6)$
+  + $(4,pi)$
+]
+#my-solution-block[
+  + $(2,(2pi)/3)$
+  + $(2,pi/4)$
+  + $(-1,pi/6)$
+  + $(4,pi)$
+]
+
+#theorem[Converting from Cartesian to Polar Coordinates][
+  Given Cartesian coordinates $(x,y)$, we can convert these to polar coordinates by using
+  $ r^2 = x^2 + y^2,"    " tan(theta)=y/x $
+  Being careful to use the "correct" inverse of $r^2$ or $tan(theta)$.
+]
+#warning-block[
+  This does not give us $r$ and $theta$, but $r^2$ and $tan(theta)$. The inverse of $r^2$ only gives positive values, but $r$ could be negative! Similarly, $arctan$ has range $(-pi/2,pi/2)$, if the angle we need is outside this range we have to add $pi$ to find the correct angle. A sketch will help you with these!
+]
 
 #emph-block[
   10.3 Section Summary:

@@ -18,7 +18,8 @@
 			minor y tick num=1,
 			ymax=1.2,
 		]
-		\draw[red,<->, thick] (0,0) -- ({deg(2*pi/3)},0.75) node[midway, above right] {$r$};
+		\addplot[red,<->, thick] coordinates {({deg(2*pi/3)},0) ({deg(2*pi/3)},0.75)} node[midway, above right] {$r$};
+		% \draw[red,<->, thick] (0,0) -- ({deg(2*pi/3)},0.75) node[midway, above right] {$r$};
 		\addplot[data cs=polarrad,<->, thick,draw=green!50!black,domain=0:{2*pi/3}] {0.25} node[pos=0.5,above,color=green!50!black] {$\theta$};
 		\node[inner sep = 0, minimum size = 4pt, fill = blue, circle, label={above:$P(r,\theta)$}] at ({deg(2*pi/3)},0.75) {}; % (angle, radius)
 		\node[label={below:$\mathcal{O}$}] at (0,0) {};
