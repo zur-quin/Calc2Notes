@@ -65,7 +65,7 @@
   </defs>
   <path
      fill="none"
-     stroke-width="0.3985"
+     stroke-width="0.39851"
      stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
@@ -96,13 +96,13 @@
   </g>
   <path
      fill="none"
-     stroke-width="0.3985"
+     stroke-width="0.39851"
      stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 209.7665 0.00134375 C 209.7665 6.263062 204.688375 11.337281 198.426656 11.337281 C 192.164938 11.337281 187.090719 6.263062 187.090719 0.00134375 C 187.090719 -6.260375 192.164938 -11.3385 198.426656 -11.3385 C 204.688375 -11.3385 209.7665 -6.260375 209.7665 0.00134375 Z M 209.7665 0.00134375 "
+     d="M 209.762594 0.00134375 C 209.762594 6.263062 204.688375 11.337281 198.426656 11.337281 C 192.164938 11.337281 187.086813 6.263062 187.086813 0.00134375 C 187.086813 -6.260375 192.164938 -11.3385 198.426656 -11.3385 C 204.688375 -11.3385 209.762594 -6.260375 209.762594 0.00134375 Z M 209.762594 0.00134375 "
      transform="matrix(1, 0, 0, -1, 28.546, 43.599)"
      id="path8" />
   <g
@@ -127,29 +127,29 @@
   </g>
   <path
      fill="none"
-     stroke-width="0.3985"
+     stroke-width="0.39851"
      stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 19.840719 0.282594 L 187.090719 0.282594 "
+     d="M 19.840719 0.282594 L 187.086813 0.282594 "
      transform="matrix(1, 0, 0, -1, 28.546, 43.599)"
      id="path10" />
   <path
      fill="none"
-     stroke-width="0.3985"
+     stroke-width="0.39851"
      stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 70.868063 0.00134375 L 68.032125 -22.678344 L 73.700094 -22.678344 Z M 70.868063 0.00134375 "
+     d="M 70.864156 0.00134375 L 68.032125 -22.678344 L 73.700094 -22.678344 Z M 70.864156 0.00134375 "
      transform="matrix(1, 0, 0, -1, 28.546, 43.599)"
      id="path11" />
   <path
      fill="none"
-     stroke-width="0.3985"
+     stroke-width="0.39851"
      stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
@@ -160,25 +160,25 @@
      id="path12" />
   <path
      fill="none"
-     stroke-width="0.3985"
-     stroke-linecap="square"
+     stroke-width="0.39851"
+     stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 0.0987663 -2.592044 L 0.0987663 2.59155 "
-     transform="matrix(-1, 0, 0, 1, 28.84486, 15.2522)"
+     d="M -0.00083375 2.290419 L -0.00083375 -2.291612 "
+     transform="matrix(-1, 0, 0, 1, 28.74526, 15.25255)"
      id="path13" />
   <path
      fill="none"
-     stroke-width="0.3985"
-     stroke-linecap="square"
+     stroke-width="0.39851"
+     stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 0.100694 -2.59155 L 0.100694 2.592044 "
-     transform="matrix(1, 0, 0, -1, 99.11415, 15.2522)"
+     d="M -0.0019125 2.291612 L -0.0019125 -2.290419 "
+     transform="matrix(1, 0, 0, -1, 99.21285, 15.25255)"
      id="path14" />
   <g
      fill="rgb(0%, 0%, 0%)"
@@ -202,25 +202,25 @@
   </g>
   <path
      fill="none"
-     stroke-width="0.3985"
+     stroke-width="0.39851"
      stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 70.868063 28.345094 L 198.129781 28.345094 "
+     d="M 70.864156 28.345094 L 198.125875 28.345094 "
      transform="matrix(1, 0, 0, -1, 28.546, 43.599)"
      id="path15" />
   <path
      fill="none"
-     stroke-width="0.3985"
-     stroke-linecap="square"
+     stroke-width="0.39851"
+     stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 0.0986575 -2.59155 L 0.0986575 2.592044 "
-     transform="matrix(1, 0, 0, -1, 226.67478, 15.2522)"
+     d="M 0.0015575 2.291612 L 0.0015575 -2.290419 "
+     transform="matrix(1, 0, 0, -1, 226.77188, 15.25255)"
      id="path16" />
   <g
      fill="rgb(0%, 0%, 0%)"
@@ -244,36 +244,36 @@
   </g>
   <path
      fill="none"
-     stroke-width="0.3985"
+     stroke-width="0.39851"
      stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M -27.88975 -28.346313 L -0.299906 -28.346313 "
+     d="M -27.948344 -28.346313 L -0.299906 -28.346313 "
      transform="matrix(1, 0, 0, -1, 28.546, 43.599)"
      id="path17" />
   <path
      fill="none"
-     stroke-width="0.31879"
+     stroke-width="0.39851"
      stroke-linecap="round"
      stroke-linejoin="round"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M -1.194082 1.593263 C -1.096426 0.995606 0.00123 0.101075 0.298105 -0.0004875 C 0.00123 -0.0981437 -1.096426 -0.996581 -1.194082 -1.594237 "
-     transform="matrix(-1, 0, 0, 1, 0.65748, 71.9458)"
+     d="M -2.073856 2.390488 C -1.69495 0.956894 -0.8512 0.277206 0.0003625 -0.0001375 C -0.8512 -0.277481 -1.69495 -0.957169 -2.073856 -2.390762 "
+     transform="matrix(-1, 0, 0, 1, 0.3988, 71.94545)"
      id="path18" />
   <path
      fill="none"
-     stroke-width="0.3985"
-     stroke-linecap="square"
+     stroke-width="0.39851"
+     stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 0.100516 -2.589356 L 0.100516 2.590331 "
-     transform="matrix(1, 0, 0, -1, 28.24714, 71.9458)"
+     d="M 0.00091625 2.293106 L 0.00091625 -2.292831 "
+     transform="matrix(1, 0, 0, -1, 28.34674, 71.94545)"
      id="path19" />
   <g
      fill="rgb(0%, 0%, 0%)"
@@ -297,7 +297,7 @@
   </g>
   <path
      fill="none"
-     stroke-width="0.3985"
+     stroke-width="0.39851"
      stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
@@ -308,14 +308,14 @@
      id="path20" />
   <path
      fill="none"
-     stroke-width="0.3985"
-     stroke-linecap="square"
+     stroke-width="0.39851"
+     stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 0.100694 -2.589356 L 0.100694 2.590331 "
-     transform="matrix(1, 0, 0, -1, 99.11415, 71.9458)"
+     d="M -0.0019125 2.293106 L -0.0019125 -2.292831 "
+     transform="matrix(1, 0, 0, -1, 99.21285, 71.94545)"
      id="path21" />
   <g
      fill="rgb(0%, 0%, 0%)"
@@ -339,25 +339,25 @@
   </g>
   <path
      fill="none"
-     stroke-width="0.3985"
+     stroke-width="0.39851"
      stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 70.868063 -28.346313 L 198.129781 -28.346313 "
+     d="M 70.864156 -28.346313 L 198.125875 -28.346313 "
      transform="matrix(1, 0, 0, -1, 28.546, 43.599)"
      id="path22" />
   <path
      fill="none"
-     stroke-width="0.3985"
-     stroke-linecap="square"
+     stroke-width="0.39851"
+     stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 0.0986575 -2.589356 L 0.0986575 2.590331 "
-     transform="matrix(1, 0, 0, -1, 226.67478, 71.9458)"
+     d="M 0.0015575 2.293106 L 0.0015575 -2.292831 "
+     transform="matrix(1, 0, 0, -1, 226.77188, 71.94545)"
      id="path23" />
   <g
      fill="rgb(0%, 0%, 0%)"
@@ -381,25 +381,25 @@
   </g>
   <path
      fill="none"
-     stroke-width="0.3985"
+     stroke-width="0.39851"
      stroke-linecap="butt"
      stroke-linejoin="miter"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M 198.426656 -28.346313 L 226.317281 -28.346313 "
+     d="M 198.426656 -28.346313 L 226.371969 -28.346313 "
      transform="matrix(1, 0, 0, -1, 28.546, 43.599)"
      id="path24" />
   <path
      fill="none"
-     stroke-width="0.31879"
+     stroke-width="0.39851"
      stroke-linecap="round"
      stroke-linejoin="round"
      stroke="rgb(0%, 0%, 0%)"
      stroke-opacity="1"
      stroke-miterlimit="10"
-     d="M -1.194231 1.594237 C -1.096575 0.996581 0.00108125 0.0981437 0.297956 0.0004875 C 0.00108125 -0.101075 -1.096575 -0.995606 -1.194231 -1.593263 "
-     transform="matrix(1, 0, 0, -1, 254.8622, 71.9458)"
+     d="M -2.071435 2.390762 C -1.692529 0.957169 -0.848779 0.277481 -0.0011225 0.0001375 C -0.848779 -0.277206 -1.692529 -0.956894 -2.071435 -2.390488 "
+     transform="matrix(1, 0, 0, -1, 255.11831, 71.94545)"
      id="path25" />
   <g
      fill="rgb(0%, 0%, 0%)"

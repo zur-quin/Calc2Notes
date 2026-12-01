@@ -1,0 +1,36 @@
+\documentclass[convert={svg,command=\unexpanded{{inkscape\space --pdf-poppler\space --export-type="svg"\space --pages=1\space -o\space \outfile\space \infile}}}]{standalone}% 'crop' is the default for v1.0, before it was 'preview'
+
+\include{../../plot_settings.tex}
+
+\usepgfplotslibrary{polar}
+\usetikzlibrary{decorations.text, decorations.pathmorphing, topaths, decorations.markings, arrows.meta} 
+
+
+\begin{document}
+\begin{tikzpicture}
+	\begin{axis}[
+			twoDaxis,
+			xmin = -2.5, xmax = 2.5,
+			ymin=-2.5, ymax=2.5,
+			% xtick={0,30,...,360},
+			% ytick={0,1,2},
+			% yticklabels={{},1,2},
+			% xticklabels = {0, $\frac{\pi}{6}$, $\frac{\pi}{3}$, $\frac{\pi}{2}$, $\frac{2\pi}{3}$, $\frac{5\pi}{6}$, $\pi$,$\frac{7\pi}{6}$, $\frac{4\pi}{3}$, $\frac{3\pi}{2}$, $\frac{5\pi}{3}$, $\frac{11\pi}{6}$},
+			grid=both,
+			major grid style={gray!50},
+			% minor grid style={dotted},
+			% minor x tick num=1,
+			% minor y tick num=3,
+			% ymax=2.3,
+		]
+		\node[inner sep = 0, minimum size = 4pt, fill = blue, circle, label={above:$P(-2,0)$}] at (-2,0) {};
+		\draw[blue,dashed, ultra thick] (0,0) -- (-2,0) node[pos=0.6,above] {$r$};
+		\draw[blue,dashed, ultra thick] (0.5,0) arc (0:180:0.5);
+		\node[draw=none,blue] at (0.1,0.65) {$\theta$};
+		\filldraw[color=red, opacity = 0.8, fill=none](0,0) circle (1);
+		\filldraw[color=red, opacity = 0.8, fill=none](0,0) circle (2);
+		\node[label={below right:$\mathcal{O}$}] at (0,0) {};
+		\
+	\end{axis}
+\end{tikzpicture}
+\end{document}

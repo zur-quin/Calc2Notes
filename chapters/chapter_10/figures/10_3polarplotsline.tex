@@ -1,0 +1,25 @@
+\documentclass[convert={svg,command=\unexpanded{{inkscape\space --pdf-poppler\space --export-type="svg"\space --pages=1\space -o\space \outfile\space \infile}}}]{standalone}% 'crop' is the default for v1.0, before it was 'preview'
+
+\include{../../plot_settings.tex}
+
+\usepgfplotslibrary{polar}
+\usetikzlibrary{decorations.text, decorations.pathmorphing, topaths, decorations.markings, arrows.meta} 
+
+
+\begin{document}
+\begin{tikzpicture}
+	\begin{polaraxis}[
+			xtick={0,30,...,360},
+			xticklabels = {0, $\frac{\pi}{6}$, $\frac{\pi}{3}$, $\frac{\pi}{2}$, $\frac{2\pi}{3}$, $\frac{5\pi}{6}$, $\pi$,$\frac{7\pi}{6}$, $\frac{4\pi}{3}$, $\frac{3\pi}{2}$, $\frac{5\pi}{3}$, $\frac{11\pi}{6}$},
+			grid=both,
+			major grid style={gray!50},
+			minor grid style={dotted},
+			minor x tick num=1,
+			minor y tick num=1,
+			ymax=2.2,
+		]
+		\addplot[blue,thick,samples=2,<->] coordinates  {({deg(2)},-1.75) ({deg(2)},1.75)};
+		\addplot[data cs=polarrad,<->, thick,draw=green!50!black,domain=0:{2}] {0.25} node[pos=0.5,above right,color=green!50!black] {$\theta=2$};
+	\end{polaraxis}
+\end{tikzpicture}
+\end{document}
